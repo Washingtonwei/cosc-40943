@@ -173,6 +173,27 @@ Every action changes the system. None of them is "be more careful."
 <!--
 ## Drafting notes (raw: distribute into template sections, then delete before `stable`)
 
+### Circuit breaker, the fifth decision in 4.4 (Fall 2027)
+
+Add "Circuit breaker: when to stop calling" after Retry in 4.4, built on Project Pulse's LLM proxy (`CO-server-side-llm-proxy`, `QS-llm-outage`, planned for `v1.8.0`). Wait until the proxy is merged, then pin the example to that commit; as of 2026-11-22 the breaker is not in Project Pulse's docs or code.
+
+The design, for one dependency on one instance (`CO-single-instance`), hand-rolled:
+
+- **Closed:** calls go through. It opens after 3 consecutive failures (timeouts, connection errors, 5xx, 429).
+- **Open:** calls return `Unavailable(DOWN)` at once, with no network call.
+- **Half-open after 30 s:** one probe call; success closes it, failure reopens it.
+- **Three, not one,** so a single blip does not switch AI off for half a minute. The probe means recovery needs no restart.
+- **No automatic retry inside the proxy:** retries multiply load during an outage, and `QS-llm-outage` puts retry in the student's hands ("offers retry").
+- **Resilience4j rejected:** a dependency and its configuration for one breaker. Easy to adopt later if more remote dependencies arrive.
+- **Test rows,** all with an injected `InstantSource`: 3 failures open it; while open, the client is never called; after 30 s one probe goes through; probe success closes it; probe failure reopens it.
+
+When writing it into the module:
+
+- **Do not teach "no automatic retry" as a rule.** The standard advice (Nygard 2018, Brooker 2015) is timeout, bounded retry with backoff and jitter, and a breaker, which 4.4's Retry paragraph already teaches. Teach the narrower lesson: retry belongs to whoever can see the whole time budget. `PER-ai-response-time` allows 15 seconds, so a retry inside the proxy spends the student's wait; a human with a retry button spends their own.
+- **Add the test rows an agent tends to miss:** a 400 does not count toward opening (a bad prompt must not trip the breaker); a success resets the count (fail, fail, success, fail stays closed); while half-open, a second concurrent request is refused, not sent as a second probe.
+- **Tie it to the off switch:** `FR-AI-enablement` is a breaker the instructor opens by hand. One sentence in 4.5 makes the connection.
+- **The Resilience4j rejection** is a short example of declining a dependency; consider citing it from `MODULE-design-of-record` as a sample key decision.
+
 ### Sources to check before `stable`
 
 - AWS timeline: start 11:48 PM PDT Oct 19, end 2:20 PM Oct 20, the race (two DNS Enactors, clean-up deleting the older plan), DWFM congestive collapse to 5:28 AM, checked against The Register's reading of the post-event summary and the instructor's 2025 deck; the AWS page itself refused the connection on 2026-10-10. NLB "until 2:09 PM" and DynamoDB recovery "about 2:25 AM" from the summary via secondary sources and the instructor's deck. Confirm all against https://aws.amazon.com/message/101925/.
