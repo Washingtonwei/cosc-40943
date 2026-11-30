@@ -11,7 +11,7 @@ Senior design is one project across two semesters and two course numbers. What y
 | Aug - Sep 2026 | COSC 40943 | Teams and clients assigned. Specification authored: glossary, vision and scope, use cases, business rules, SRS. |
 | Oct 2026 | COSC 40943 | Architecture-of-record drafted, then proven by one working vertical slice. Midterm Oct 19. |
 | Oct - Nov 2026 | COSC 40943 | Fan-out one use case at a time. Testing, static analysis, CI/CD, observability wired in. |
-| Dec 2026 | COSC 40943 | **MVP demoed to your client** (Dec 4, 7, 9). Final exam Dec 14. |
+| Dec 2026 | COSC 40943 | **MVP demoed to your client** (Dec 2, 4, 7). Final exam Dec 14. |
 | Jan - Apr 2027 | COSC 40993 | Build out the remaining use cases against the specification you already own. |
 | April 2027 | COSC 40993 | Final delivery to the client. |
 
