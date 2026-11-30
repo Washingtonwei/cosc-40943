@@ -25,7 +25,6 @@ exclude_docs: |
   slides/tier1/*
   modules/metrics-and-tech-debt.md
   modules/open-source.md
-  modules/ethics.md
   modules/dynamic-analysis.md
 
 # `mkdocs serve` watches docs/ already; add the deck machinery so editing the
@@ -114,6 +113,7 @@ nav:
       - 2. Spec a feature: assignments/spec-a-feature.md
       - 3. Add a use case: assignments/add-a-use-case.md
       - 4. Triage the analyzers: assignments/triage-the-analyzers.md
+      - 5. Hunt the bug: assignments/hunt-the-bug.md
   - Exams:
       - Midterm Study Guide: midterm.md
   - Modules: modules.md

@@ -55,3 +55,6 @@ Modules go up as they are written, in the order the course teaches them, so this
 
 [**Maintainability and Technical Debt**](modules/maintainability.md) · [slides](slides/maintainability.html)
 : Keep the next change cheap. Maintainability as the cost of the next change; technical debt as principal and interest, with Fowler's quadrant; recording debt in section 11 of your architecture-of-record instead of a merged pull request; deciding to pay now, carry it, or pay in pieces; and paying one item down with an agent, a test that fails first and a refactor on its own, shown on a real Project Pulse week bug that would have fired in 2027.
+
+[**Ethics and Professional Responsibility**](modules/ethics.md) · [slides](slides/ethics.html)
+: Treat what your software says about a person as your own statement. The Post Office Horizon scandal; finding where your code turns missing data into a claim about someone (Project Pulse's `.orElse(0.0)`); the one line that keeps a privacy promise; why merging code an agent wrote is a claim you must check; and how to raise a concern so it gets acted on.

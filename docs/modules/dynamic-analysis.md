@@ -158,7 +158,7 @@ This is ordinary production practice, not an academic exercise. Cassandra assert
 - **In studio (own project):** pick the method with the most arithmetic or the most mutable state. Write its preconditions and its postcondition as assertions. Turn its example-based test into a property-based one (`jqwik` on JUnit 5 for the Java side, `fast-check` for the Vue side), run a few thousand generated cases, and triage what comes back.
 - **Deliverable & assessment:** a pull request carrying the assertions and the property test, plus an issue for anything the run surfaced. Graded on whether the postcondition states a property rather than restating the implementation, and on the quality of the triage, not the number of failures found.
 
-**Individual assignment (Project Pulse)**: none of its own. This module supplies the last step of assignment 5, **Hunt the bug** (due Fri Nov 20): the regression test that would have caught the planted bug. Write it as an invariant wherever you can, not as one more example.
+**Individual assignment (Project Pulse)**: none of its own. This module supplies the last step of assignment 5, **Hunt the bug** (cancelled in Fall 2026): the regression test that would have caught the planted bug. Write it as an invariant wherever you can, not as one more example.
 
 ## 8. Summary / key takeaways
 

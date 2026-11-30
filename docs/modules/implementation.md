@@ -328,6 +328,6 @@ Before your agent builds the proving slice, commit the team's `.claude/settings.
 - The first test, given/when/then read off a use case, moved to `MODULE-testing`'s drafting notes on 2026-10-11, taught Fri Oct 23.
 - `MODULE-static-analysis` (week 11): PMD's `SystemPrintln` and `AvoidPrintStackTrace`. The silent catch-all is the worked example of a custom rule (`ServerErrorHandlerMustLog`, static analysis 4.8).
 - `MODULE-observability` (week 12): reading logs, Actuator `/loggers`, correlation IDs with MDC, structured output, handing the log to the agent when debugging.
-- Assignment 5 (*Hunt the bug*, Fri Nov 20): plant the bug so it surfaces as a 500 through the silent catch-all; the student fixes it and adds the regression test and the log line that would have localized it. The catch-all logs on `main` since pull request #110 (`30ad565`), so the blocking item is met. Course status open item 17 still applies.
+- Assignment 5 (*Hunt the bug*, cancelled in Fall 2026 with full credit): a wrong answer with no exception, localized from the trace, the log lines, and the queries; the student fixes it and adds the regression test and the log line that would have localized it.
 - Assignment 3 (*Add a use case*, Fri Nov 6) requires trunk-first commits, ungraded this term; grading them is in `course-design/next-offering.md`. Optionally graded against the logging rule.
 -->
