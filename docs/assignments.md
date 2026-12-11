@@ -28,7 +28,7 @@ Assignments 1 to 4 are each due about three weeks after the last, on the Friday 
 | Exam | When | Scope |
 |---|---|---|
 | **Midterm** | Mon Oct 19, in class | Weeks 1-7. What to study, week by week, is in the [Midterm Study Guide](midterm.md). |
-| **Final** | Mon Dec 14, 8:00 - 10:30 AM | Cumulative, weighted toward weeks 9-14: testing, static analysis, CI/CD, observability and debugging, maintainability and technical debt, ethics. The self-study open-source module is **not** examined. |
+| **Final** | Mon Dec 14, 8:00 AM, about 70 minutes | Cumulative, weighted toward weeks 8-14: implementation, code review, traceability, testing, static analysis, CI/CD, observability and debugging, maintainability and technical debt, ethics. What to study is in the [Final Study Guide](final.md). |
 
 Exams assess whether *you* can reason about software engineering, which is the one thing the agent cannot do on your behalf in the room. Expect questions that give you an artifact and ask you to judge it: is this requirement testable, is this the right architectural decision and what did it cost, does this trace hold up, what would you have reviewed here.
 

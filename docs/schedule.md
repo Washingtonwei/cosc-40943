@@ -39,9 +39,9 @@ Dates from the TCU Registrar's [Fall 2026 academic dates](https://registrar.tcu.
 | 13 | Nov 16, 18, 20 | Monday: work time on your project, with your TA in the room<br>Wednesday, the last lecture: maintainability and technical debt, the cost of the next change, writing debt down, and paying it with an agent<br>[Slides](slides/maintainability.html){ .mat } [Reading](modules/maintainability.md){ .mat } | **Checkpoint 3** to your TA. The traceability honesty check and the refactor with the agent move to your team's own meeting time | Fan-out plus production readiness |
 | | *Nov 23-27* | *Thanksgiving break, no class* | | |
 | 14 | Nov 30, Dec 2, 4 | Monday: prepare your MVP presentation in class, with your team (attendance required); the instructor meets each team<br>Wednesday: **MVP demos**<br>[MVP Demo instructions](mvp-demo.md){ .mat }<br>Reading, on your own and required for the final exam: Ethics and Professional Responsibility<br>[Slides](slides/ethics.html){ .mat } [Reading](modules/ethics.md){ .mat }<br>[Assignment 5](assignments/hunt-the-bug.md) is cancelled; everyone receives full credit | **MVP demos** | MVP demos |
-| 15 | Dec 7, 9 | Monday: **MVP demos**, the last day of them<br>Wednesday, the last day of class: final exam prep | *No studio, last day of class is Wed Dec 9* | MVP delivered to client |
+| 15 | Dec 7, 9 | Monday: **MVP demos**, the last day of them<br>Wednesday, the last day of class: final exam prep<br>[Final Study Guide](final.md){ .mat } | *No studio, last day of class is Wed Dec 9* | MVP delivered to client |
 
-**Final exam:** Monday, December 14, 8:00 - 10:30 AM.
+**Final exam:** Monday, December 14, 8:00 AM, SWR LH3 ([study guide](final.md)).
 
 Each week's materials are linked at the end of its lecture cell. **Slides** is that week's deck, **Story** is a narrated set piece where there is one, and **Reading** is the full written module behind the lecture, for when you want more than the deck. Reading is optional unless a row says otherwise. Links appear as material is written, so weeks further out are still bare.
 
