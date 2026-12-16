@@ -409,6 +409,24 @@ Check the content type, too. An SLI that cannot fail measures nothing.
 **Say:** I left out /actuator. The site still answers 200, because unknown paths get the Vue app. A probe that checks only the status code reports "up" from the wrong page, forever.
 :::
 
+## Where is the console? {.center}
+
+::: ask
+On your laptop, a 500 prints its stack trace in the IDE. On the server, where do you read it?
+:::
+
+::: note
+**Say:** Locally you see the request, then the stack trace, right there in the console. On Azure there's no console you're watching, the request is one in thousands, and the student who hit it just sees "A server internal error occurs." Take two or three answers before the next slide.
+:::
+
+## One failed request on staging {.center}
+
+![Application Insights' end-to-end transaction details for one failed request on Project Pulse staging. Left, the search that found it: failed requests with response code 500 in a time window. Middle, the timeline: the request as a red bar, 500 in 113.3 ms, and under it a staircase of MySQL dependency spans of 1.9 to 4.0 ms each. Right, the request's properties and a call stack that starts with org.springframework.dao.InvalidDataAccessResourceUsageException](img/observability-staging-500-transaction.png)
+
+::: note
+**Say:** This is staging, December 15. Left: how I found it, failed requests with a 500. Middle: the request, a red bar, 113 milliseconds, and under it every database query it made, at least nineteen, two to four milliseconds each. Right: the stack trace, the same one your IDE would have printed. Where it went, how long each step took, and why it failed, on one page. That page is a trace.
+:::
+
 ## Traces and spans
 
 ::: steps
