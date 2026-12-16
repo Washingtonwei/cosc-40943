@@ -667,6 +667,36 @@ Give it the stack trace, the request, and the commit that deployed at 9:02.
 **Say:** Code the agent wrote needs this most. You didn't reason through it line by line, so your intuition about where it breaks is weaker, and a plausible explanation is easy to accept. Ask for a hypothesis you can check against the evidence. Then check it.
 :::
 
+## One column, two names
+
+::: cols
+**The migration (written with an agent)**
+
+`use_case_id`
+|||
+**Hibernate's default**
+
+`use_case_artifact_id`
+:::
+
+::: joke
+It worked on my machine. My machine built its database from the code.
+:::
+
+::: note
+**Say:** Back to the staging 500 from Monday. A student piloting the requirements tool couldn't save a use case. In February an agent helped me write a migration and named a column use_case_id. Sensible name. The entity named no column, so Hibernate made up its own. Our laptops build the database from the entities, so they always agreed with the code. Staging builds it from the migrations. It disagreed, and waited ten months to mention it. Fixed in pull request 215.
+:::
+
+## A believable guess is still a guess
+
+::: key
+When an agent writes something that must match something else, ask what checks that they match. If nothing does, write the check.
+:::
+
+::: note
+**Say:** Not "don't use agents." The agent did most of it right, and it helped us find and fix this in an afternoon. A column name, an API field, a config key: anything that has to match. Our fix added a test that builds the schema both ways and compares the columns, plus the rule written where agents read it before writing a migration. A promise to be more careful fades. A test checks every time the code changes.
+:::
+
 ## Where this work lives
 
 ::: cols
