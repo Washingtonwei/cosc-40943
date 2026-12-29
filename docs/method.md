@@ -8,6 +8,10 @@
 
 That is "big design up front" with its two classic failure modes filed off: the architecture is complete in **breadth** but shallow in **depth** (so you don't over-commit), and it is **validated by a working slice** before you build on it (so you don't build on a guess). An AI coding agent does the per-use-case design and implementation against a human-authored, version-controlled contract.
 
+**In one picture:** the files your team writes, the commands your agent runs, and, in green, the places where a person decides. All of them are in the [course templates](https://github.com/tcu-cosc-40943/course-templates).
+
+![The method as files and commands. AGENTS.md tells the agent the order: specification, then design, then code. The specification templates lead to a design through /design, and the design leads to code and tests through /implement. Each step is a pull request that a person reviews, and then the next feature starts. traceability.md links every use case to its design, code, and tests, and /spec-build checks that the documents agree.](assets/course-templates-overview.svg)
+
 ## Motivation
 
 LLM coding agents are fast, but unguided they **drift**: ad-hoc prompting produces code with no durable contract, no shared vocabulary, and no record of *why*. "Vibe coding" scales poorly past a toy: there is nothing to review the code *against*, nothing to keep two features consistent, and nothing to hand to the next contributor (human or agent).

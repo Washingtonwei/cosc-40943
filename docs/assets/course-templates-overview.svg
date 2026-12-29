@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="t d"><title id="t">How the templates and commands fit together</title><desc id="d">The agent charter, AGENTS.md, sets the order: specification, then design, then code. The specification templates lead to a design through the /design command, and the design leads to code and tests through the /implement command. Each step is a pull request that a teammate reviews and merges. Then the next feature starts. Below, traceability.md links every use case to its design, code, and tests, and /spec-build checks that the documents agree.</desc>
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7A4FC0"/></marker><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B86E00"/></marker></defs>
+<rect x="1" y="1" width="1198" height="688" rx="16" fill="#FFFFFF" stroke="#D5DBE6" stroke-width="1.5"/>
+<rect x="30" y="26" width="1140" height="62" rx="12" fill="#F6F1FD" stroke="#7A4FC0" stroke-width="1.5"/>
+<text x="52" y="64" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="700" fill="#7A4FC0" text-anchor="start">AGENTS.md</text>
+<text x="190" y="63" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1F2937" text-anchor="start">The agent charter. Your agent reads it every session: specification first, then design, then code.</text>
+<text x="1150" y="63" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="600" fill="#7A4FC0" text-anchor="end">CLAUDE.md points to it</text>
+<path d="M1035 158 C1000 104 200 104 165 154" fill="none" stroke="#B86E00" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#m)"/>
+<rect x="536" y="104" width="128" height="28" rx="4" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="600" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#B86E00" text-anchor="middle">next feature</text>
+<rect x="30" y="162" width="300" height="322" rx="12" fill="#F1F4F9" stroke="#3B4A69" stroke-width="1.5"/>
+<text x="180.0" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#1F2937" text-anchor="middle">1. Specification</text>
+<text x="180.0" y="219" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#5B6475" text-anchor="middle">What the system must do</text>
+<path d="M30 438 h300" stroke="#3B4A69" stroke-opacity=".35"/>
+<rect x="450" y="162" width="300" height="322" rx="12" fill="#F1F4F9" stroke="#3B4A69" stroke-width="1.5"/>
+<text x="600.0" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#1F2937" text-anchor="middle">2. Design</text>
+<text x="600.0" y="219" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#5B6475" text-anchor="middle">How to build it</text>
+<path d="M450 438 h300" stroke="#3B4A69" stroke-opacity=".35"/>
+<rect x="870" y="162" width="300" height="322" rx="12" fill="#F6F1FD" stroke="#7A4FC0" stroke-width="1.5"/>
+<text x="1020.0" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#1F2937" text-anchor="middle">3. Code and tests</text>
+<text x="1020.0" y="219" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#5B6475" text-anchor="middle">Built from the design</text>
+<path d="M870 438 h300" stroke="#7A4FC0" stroke-opacity=".35"/>
+<circle cx="60" cy="461" r="10" fill="#1F7A4D"/><path d="M55.5 461 l3.2 3.6 l6-7" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="78" y="467" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#1F7A4D" text-anchor="start">Pull request, reviewed</text>
+<circle cx="480" cy="461" r="10" fill="#1F7A4D"/><path d="M475.5 461 l3.2 3.6 l6-7" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="498" y="467" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#1F7A4D" text-anchor="start">Pull request, reviewed</text>
+<circle cx="900" cy="461" r="10" fill="#1F7A4D"/><path d="M895.5 461 l3.2 3.6 l6-7" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="918" y="467" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#1F7A4D" text-anchor="start">Pull request, reviewed</text>
+<rect x="46" y="232" width="268" height="25" rx="5" fill="#FFFFFF" stroke="#B4BDCC" stroke-width="1"/>
+<text x="56" y="249" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="600" fill="#1F2937" text-anchor="start">client-interview-guide.md</text>
+<rect x="46" y="260.5" width="268" height="25" rx="5" fill="#FFFFFF" stroke="#B4BDCC" stroke-width="1"/>
+<text x="56" y="277.5" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="600" fill="#1F2937" text-anchor="start">vision-and-scope.md</text>
+<rect x="46" y="289.0" width="268" height="25" rx="5" fill="#FFFFFF" stroke="#B4BDCC" stroke-width="1"/>
+<text x="56" y="306.0" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="600" fill="#1F2937" text-anchor="start">project-glossary.md</text>
+<rect x="46" y="317.5" width="268" height="25" rx="5" fill="#FFFFFF" stroke="#B4BDCC" stroke-width="1"/>
+<text x="56" y="334.5" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="600" fill="#1F2937" text-anchor="start">use-cases.md</text>
+<rect x="46" y="346.0" width="268" height="25" rx="5" fill="#FFFFFF" stroke="#B4BDCC" stroke-width="1"/>
+<text x="56" y="363.0" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="600" fill="#1F2937" text-anchor="start">business-rules.md</text>
+<rect x="46" y="374.5" width="268" height="25" rx="5" fill="#FFFFFF" stroke="#B4BDCC" stroke-width="1"/>
+<text x="56" y="391.5" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="10.8" font-weight="600" fill="#1F2937" text-anchor="start">software-requirements-specification.md</text>
+<rect x="46" y="403.0" width="268" height="25" rx="5" fill="#FFFFFF" stroke="#B4BDCC" stroke-width="1"/>
+<text x="56" y="420.0" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="600" fill="#1F2937" text-anchor="start">OPEN-ISSUES.md</text>
+<rect x="466" y="246" width="268" height="48" rx="5" fill="#FFFFFF" stroke="#B4BDCC" stroke-width="1"/>
+<text x="476" y="264" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600" fill="#1F2937" text-anchor="start">architectural-design.md</text>
+<text x="476" y="284" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="start">Once: the map of the whole system</text>
+<rect x="466" y="310" width="268" height="48" rx="5" fill="#FFFFFF" stroke="#B4BDCC" stroke-width="1"/>
+<text x="476" y="328" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600" fill="#1F2937" text-anchor="start">design-of-record.md</text>
+<text x="476" y="348" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5B6475" text-anchor="start">One for each use case area</text>
+<text x="600" y="388" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#5B6475" text-anchor="middle">Decisions, diagrams, and</text>
+<text x="600" y="408" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#5B6475" text-anchor="middle">one planned test for every flow</text>
+<text x="890" y="254" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#1F2937" text-anchor="start">Trunk first</text>
+<text x="890" y="275" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#5B6475" text-anchor="start">The shared code. The agent stops</text>
+<text x="890" y="294" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#5B6475" text-anchor="start">so you can read it.</text>
+<text x="890" y="322" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#1F2937" text-anchor="start">Then the leaves</text>
+<text x="890" y="343" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#5B6475" text-anchor="start">New code only this feature uses.</text>
+<text x="890" y="372" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#1F2937" text-anchor="start">Tests</text>
+<text x="890" y="393" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#5B6475" text-anchor="start">One for every flow in the design.</text>
+<path d="M336 312 H442" stroke="#7A4FC0" stroke-width="3" marker-end="url(#p)"/>
+<rect x="347.4" y="262" width="85.2" height="32" rx="16" fill="#7A4FC0" stroke="#7A4FC0" stroke-width="1.5"/>
+<text x="390" y="283" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">/design</text>
+<text x="390" y="338" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#1F7A4D" text-anchor="middle">stops for you</text>
+<path d="M756 312 H862" stroke="#7A4FC0" stroke-width="3" marker-end="url(#p)"/>
+<rect x="753.0" y="262" width="114.0" height="32" rx="16" fill="#7A4FC0" stroke="#7A4FC0" stroke-width="1.5"/>
+<text x="810" y="283" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">/implement</text>
+<text x="810" y="338" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#1F7A4D" text-anchor="middle">stops for you</text>
+<rect x="30" y="528" width="1140" height="108" rx="12" fill="#FEF7EA" stroke="#B86E00" stroke-width="1.5"/>
+<path d="M180 484 V528" stroke="#B86E00" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M600 484 V528" stroke="#B86E00" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M1020 484 V528" stroke="#B86E00" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<text x="52" y="565" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="20" font-weight="700" fill="#B86E00" text-anchor="start">traceability.md</text>
+<text x="250" y="564" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1F2937" text-anchor="start">One row for each use case, linking it to its design, code, and tests.</text>
+<rect x="52" y="588" width="136" height="34" rx="17" fill="#7A4FC0" stroke="#7A4FC0" stroke-width="1.5"/>
+<text x="120" y="610" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">/spec-build</text>
+<text x="206" y="610" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1F2937" text-anchor="start">Checks that all your documents still agree, then stops. You choose what to fix.</text>
+<text x="40" y="665" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#7A4FC0" text-anchor="start">Purple: the agent and what it does</text>
+<text x="320" y="665" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#1F7A4D" text-anchor="start">Green: where a person decides</text>
+<text x="1160" y="665" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1F7A4D" text-anchor="end">Every pull request starts from PULL_REQUEST_TEMPLATE.md</text>
+</svg>
