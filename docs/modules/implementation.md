@@ -118,7 +118,7 @@ An estimate is not a performance score. Once estimates are used to pressure peop
 
 **Cognitive debt** is code the team accepted without understanding it (Kosmyna et al. 2025). An agent writes more than a person can read, so it piles up fast. Like technical debt, it compounds: the next session builds on code nobody can explain, and the first defect in it is debugged from scratch.
 
-The defense is to commit in steps a reviewer can read, cut along the design:
+The defense is to commit in steps a reviewer can read, cut along the design. The words *trunk* and *leaf* come from John Kim (2026), who uses them to decide how deeply to review AI-written code:
 
 | Step | What goes in it | Why |
 |---|---|---|
@@ -286,6 +286,7 @@ Before your agent builds the proving slice, commit the team's `.claude/settings.
 - Tian, Z., Zhang, Z., Xiao, T., Wang, D., Kondo, M., Chen, J., and Kamei, Y. "'Refactoring Runaway': Understanding and Mitigating Tangled Refactorings in Coding Agents for Issue Resolution." arXiv:2605.22526, 2026. <https://arxiv.org/abs/2605.22526>
 - Yan, W. "Don't Build Multi-Agents." Cognition, June 12, 2025. <https://cognition.com/blog/dont-build-multi-agents>
 - Anthropic. "Run parallel sessions with worktrees," Claude Code documentation, read 2026-10-10. <https://code.claude.com/docs/en/worktrees>
+- Kim, J. "How I Review AI Code." YouTube, September 21, 2026. <https://www.youtube.com/watch?v=b2QkhmQ0sT0>
 
 ## 10. Self-check
 

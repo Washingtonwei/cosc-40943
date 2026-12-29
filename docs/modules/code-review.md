@@ -75,7 +75,7 @@ Review began as **formal inspection**: planned meetings, prepared reviewers, a m
 
 ### 4.3 How deep: trunk, security rule, leaf
 
-The pull request arrives in the commits [AI-Assisted Implementation 4.6](implementation.md#46-size-the-step-to-the-review) asked for, and the commits set the depth:
+The pull request arrives in the commits [AI-Assisted Implementation 4.6](implementation.md#46-size-the-step-to-the-review) asked for, and the commits set the depth. Reading trunk code more deeply than leaf code is John Kim's advice (2026):
 
 | Commit | Depth |
 |---|---|
@@ -193,6 +193,7 @@ Naming the contract changed what the agent read: the second run reviewed the cha
 - Pirouzkhah, S., Wurzel Gonçalves, P., and Bacchelli, A. "The Value of Effective Pull Request Description." 2026. <https://arxiv.org/abs/2602.14611>
 - Willison, S. "Anti-patterns: things to avoid," in *Agentic Engineering Patterns*, 2026. <https://simonwillison.net/guides/agentic-engineering-patterns/anti-patterns/> Week 8 reading.
 - Anthropic. "Code Review," Claude Code documentation, read 2026-10-05. <https://code.claude.com/docs/en/code-review>
+- Kim, J. "How I Review AI Code." YouTube, September 21, 2026. <https://www.youtube.com/watch?v=b2QkhmQ0sT0>
 
 ## 10. Self-check
 
