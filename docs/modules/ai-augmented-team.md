@@ -345,7 +345,7 @@ Project Pulse is a worked example, and the instructive part is that it is not on
 
 Conventions live next to the code they govern, so an agent working in the backend does not have to load the frontend's rules to find its own. The root file carries what is true about the whole project.
 
-What belongs in yours, in week 2:
+Start from the [charter template](https://github.com/tcu-cosc-40943/course-templates/tree/main/agent-charter), which holds both files. What belongs in yours, in week 2:
 
 1. **What the product is**, in three sentences, and who the client is.
 2. **How to run it**, exactly. The commands, in order, that take a clean machine to a running app.
