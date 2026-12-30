@@ -1,7 +1,7 @@
 # COSC 40943: Software Engineering
 
-**Fall 2026, section 020. MWF 10:00 - 10:50 AM, SWR LH3.**
-Instructor: Bingyang Wei, b.wei@tcu.edu, TUC 341D, office hours MW 11:00 - 12:00 or by appointment.
+**Taught in Fall 2026**, section 020, MWF 10:00 - 10:50 AM, SWR LH3, to 77 students in 13 teams. The course has ended, and the teams continue in COSC 40993 this spring.
+Instructor: Bingyang Wei, b.wei@tcu.edu, TUC 341D.
 
 ## What this course is
 

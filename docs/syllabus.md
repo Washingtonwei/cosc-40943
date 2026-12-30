@@ -203,7 +203,7 @@ This course requires you to use an AI coding agent, and it holds you responsible
 
 ## Academic Integrity
 
-This course operates under TCU's [Academic Conduct Policy](http://tcu.smartcatalogiq.com/current/Undergraduate-Catalog/Student-Policies/Academic-Conduct-Policy-Details) and Section 3.4 of the Student Code of Conduct. Where they conflict with anything here, the university policy governs.
+This course operates under TCU's Academic Conduct Policy and Section 3.4 of the Student Code of Conduct, in the [Student Handbook](https://deanofstudents.tcu.edu/student-handbook/). Where they conflict with anything here, the university policy governs.
 
 Because an agent writes code in this course, the usual line between help and dishonesty needs stating in operational terms:
 

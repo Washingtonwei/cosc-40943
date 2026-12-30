@@ -1,11 +1,11 @@
 # Midterm Study Guide
 
+*This exam was given on October 19, 2026. The guide stays up because it shows what the course asks students to be able to do.*
+
 **When:** Monday, October 19, 2026, in class (50 minutes)
 **Weight:** 15% of your grade
 **Format:** a TCU Online quiz, taken on your laptop in Respondus LockDown Browser
 **Allowed:** your laptop, running the exam in LockDown Browser. No notes, no other devices, no agent.
-
-**Before Monday:** install LockDown Browser (TCU Online links the download from the exam's page) and launch it once to make sure it runs. Bring your laptop charged. If you have no working laptop, tell the instructor before class; a few paper copies will be on hand.
 
 ## What the exam looks like
 

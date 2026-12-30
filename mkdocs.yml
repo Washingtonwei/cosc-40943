@@ -31,6 +31,7 @@ exclude_docs: |
 # theme or the hook also triggers a live reload.
 watch:
   - decks
+  - overrides
 
 extra_css:
   - assets/extra.css
@@ -43,6 +44,7 @@ extra_javascript:
 
 theme:
   name: material
+  custom_dir: overrides  # overrides/main.html holds the notice at the top of every page
   icon:
     repo: fontawesome/brands/github
   features:

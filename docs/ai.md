@@ -80,7 +80,7 @@ A fair objection: if the agent writes the code, do you learn to write code? The 
 
 ## TCU academic conduct
 
-This course policy operates within TCU's [Academic Conduct Policy](http://tcu.smartcatalogiq.com/current/Undergraduate-Catalog/Student-Policies/Academic-Conduct-Policy-Details) and Section 3.4 of the Student Code of Conduct. Where they conflict, the university policy governs.
+This course policy operates within TCU's Academic Conduct Policy and Section 3.4 of the Student Code of Conduct, in the [Student Handbook](https://deanofstudents.tcu.edu/student-handbook/). Where they conflict, the university policy governs.
 
 TCU's university-wide statement on AI use:
 

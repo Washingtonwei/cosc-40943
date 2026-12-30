@@ -34,8 +34,6 @@ Clients write project briefs before the semester. **The instructor assigns stude
 
 **[Teams, clients, and TAs are published here.](teams.md)** Each team is assigned a TA who stays with it all semester. **Your client brief is on TCU Online**, filed under your team's number.
 
-Read it before Friday. Friday's studio is your team's first hour together, and you will spend it planning, not reading.
-
 ## What you deliver this fall
 
 Your specification and design set lives as version-controlled Markdown in your team's GitHub repository, a public repository owned by one named member ([how to set it up](studio.md#where-your-repository-lives)). It is not a pile of documents produced for a grade; it is the contract your coding agent builds against, and it is the reason your agent's output can be reviewed at all.

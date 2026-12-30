@@ -1,8 +1,8 @@
 # Schedule
 
-August 24 to December 9, 2026. Monday and Wednesday are lecture, demonstrated on Project Pulse. Friday is [studio](studio.md), where your team applies the week's move to your own client project.
+August 24 to December 9, 2026. Monday and Wednesday were lecture, demonstrated on Project Pulse. Friday was [studio](studio.md), where each team applied the week's move to its own client project.
 
-This calendar represents current plans. Changes will be announced in class and pushed to this page.
+This is the calendar as the course was taught, with the changes made along the way.
 
 ## No class on these days
 

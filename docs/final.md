@@ -1,11 +1,11 @@
 # Final Study Guide
 
+*This exam was given on December 14, 2026. The guide stays up because it shows what the course asks students to be able to do.*
+
 **When:** Monday, December 14, 2026, 8:00 AM, SWR LH3. The exam takes about 70 minutes; leave when you finish.
 **Weight:** 15% of your grade
 **Format:** a TCU Online quiz, taken on your laptop in Respondus LockDown Browser, like the midterm
 **Allowed:** your laptop, running the exam in LockDown Browser. No notes, no other devices, no agent.
-
-**Before Monday:** make sure LockDown Browser still launches on your laptop, and bring it charged. If you have no working laptop, tell the instructor before the exam; a few paper copies will be on hand.
 
 ## What the exam looks like
 

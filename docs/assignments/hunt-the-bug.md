@@ -23,9 +23,7 @@ Assignment 2 asked you to specify this reminder, and Project Pulse built it from
 
 ## Your assignment repository
 
-Fork this one:
-
-**<https://github.com/tcu-cosc-40943/hunt-the-bug>**
+You would have forked `tcu-cosc-40943/hunt-the-bug`, which was not published because the assignment was cancelled.
 
 !!! warning "1. Turn Issues on in your fork"
     A new fork has its **Issues tab disabled**. Switch it on: **Settings → General → Features → Issues**.

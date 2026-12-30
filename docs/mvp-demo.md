@@ -1,5 +1,7 @@
 # MVP Demo
 
+*All 13 teams gave their demos on December 2, 4, and 7, 2026. These are the instructions they worked from.*
+
 **When:** in class, Wednesday Dec 2, Friday Dec 4, and Monday Dec 7, four or five teams each day. Your team already knows its day.
 **Length:** about 10 minutes per team, questions included: about 8 minutes to present, 2 for questions. A timer runs, so rehearse with one.
 **Audience:** your client (invite them, in person or on Zoom), your TA, the instructor, and your classmates.
