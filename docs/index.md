@@ -3,16 +3,6 @@
 **Fall 2026, section 020. MWF 10:00 - 10:50 AM, SWR LH3.**
 Instructor: Bingyang Wei, b.wei@tcu.edu, TUC 341D, office hours MW 11:00 - 12:00 or by appointment.
 
-!!! important "Week 10: testing Monday, then two studio days for your proving slice"
-
-    **Monday Oct 26 is the testing lecture.** The deck is on the [Schedule](schedule.md).
-
-    **Wednesday Oct 28 and Friday Oct 30 are both studio, run by your TAs.** Install the new `/design` and `/implement` commands from [course-templates](https://github.com/tcu-cosc-40943/course-templates/tree/main/.claude/commands), merge your proving slice's design, then build, review, and merge the slice. Find your team's row in the table on the [Studio page](studio.md#week-10-oct-28-and-30-catch-up-on-your-proving-slice) before Wednesday; it is your plan for both days.
-
-    **Checkpoint 2 moves to week 11:** a 20-minute demo with your TA, in a slot your team books outside class by **Fri Nov 6**. Book it in your team's Slack channel by the end of Friday's studio. The [checklist](project.md#checkpoint-2-checklist) has not changed.
-
-    **New dates:** [assignment 3](assignments.md) is due Fri Nov 6 and assignment 4 Fri Nov 13. Checkpoint 3 is Fri Nov 20.
-
 ## What this course is
 
 Software engineering assumed for fifty years that humans perform every engineering activity. That assumption no longer holds. AI can read requirements, generate design and code, write tests, review pull requests, and analyze logs.

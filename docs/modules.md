@@ -4,9 +4,7 @@ A module is the full written version of a lecture topic. The deck is the fast ve
 
 **Reading a module is optional unless the [schedule](schedule.md) says otherwise.** The schedule is also where you find out when each topic is taught, and it links that week's slides and reading directly.
 
-Modules go up as they are written, in the order the course teaches them, so this list grows through the term.
-
-## Published so far
+## The modules
 
 [**SE and What AI Changes**](modules/se-and-ai.md) · [slides](slides/se-and-ai.html)
 : What is left for a software engineer when the agent can write the code. Places a task on the delegation boundary, and sizes an unfamiliar problem in twenty minutes well enough to defend it against the agent's version. Also the life-cycle models (waterfall as Royce actually wrote it, incremental and iterative, spiral, the Unified Process, Scrum and Kanban) and where this course's method sits among them.

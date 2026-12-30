@@ -43,7 +43,7 @@ Dates from the TCU Registrar's [Fall 2026 academic dates](https://registrar.tcu.
 
 **Final exam:** Monday, December 14, 8:00 AM, SWR LH3 ([study guide](final.md)).
 
-Each week's materials are linked at the end of its lecture cell. **Slides** is that week's deck, **Story** is a narrated set piece where there is one, and **Reading** is the full written module behind the lecture, for when you want more than the deck. Reading is optional unless a row says otherwise. Links appear as material is written, so weeks further out are still bare.
+Each week's materials are linked at the end of its lecture cell. **Slides** is that week's deck, **Story** is a narrated set piece where there is one, and **Reading** is the full written module behind the lecture, for when you want more than the deck. Reading is optional unless a row says otherwise.
 
 <!-- Materials chips: end the lecture cell with <br> then one chip per item. Week 1 is the
      worked example. Styles are in docs/assets/extra.css.
@@ -68,7 +68,7 @@ Four times in the term, your team presents a checkpoint to its TA. Three of them
 Some topics get no row of their own because they are practiced continuously rather than taught once.
 
 - **Code review.** Every studio reviews AI output. This is the highest-leverage human skill in the course.
-- **Traceability.** Practiced weekly after the week 8 anchor, on your growing codebase.
+- **Traceability.** Practiced weekly after the week 9 anchor, on your growing codebase.
 - **Risk.** Every topic carries the classic failure and the one AI introduces or amplifies.
 - **The delegation boundary.** Revisited at each new topic: what do we hand the agent here, and what stays human?
 - **Security.** Enters in week 6 as an architecturally significant requirement, then threads through implementation, static analysis, and CI/CD.
