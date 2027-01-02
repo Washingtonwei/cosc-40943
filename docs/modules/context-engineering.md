@@ -95,7 +95,7 @@ Take the defect in `getPeerEvaluationAverage`, where a student nobody evaluated 
 
 Four turns, and the reason it was four is that your words matched the code's words.
 
-**Which is the part worth keeping.** The query is assembled out of your vocabulary, so your naming consistency *is* the hit rate. Ask the same question as "why does a peer review score show zero" and turn 1 searches for `peerReview`. Across Project Pulse that returns **0 results**, against **83** for `PeerEvaluation`, because the codebase says `PeerEvaluation` everywhere. The agent does not stop when a search misses. It widens, reads five wrong files, and reaches the same method with your window part full and your budget part spent.
+**Which is the part worth keeping.** The query is assembled out of your vocabulary, so your naming consistency *is* the hit rate. Ask the same question as "why does a peer review score show zero" and turn 1 searches for `peerReview`. Across Project Pulse that matches **0 files**, against **89** for `PeerEvaluation`, because the codebase says `PeerEvaluation` everywhere. The agent does not stop when a search misses. It widens, reads five wrong files, and reaches the same method with your window part full and your budget part spent.
 
 So the glossary rule from week 3 is not tidiness, it is what makes the agent's first guess land. Project Pulse's own charter states it:
 
@@ -103,7 +103,7 @@ So the glossary rule from week 3 is not tidiness, it is what makes the agent's f
 
 The sharpest case is an abbreviation. Project Pulse's requirements module is the package `ram/`, so an agent asked about "requirements authoring" searches for `requirementsAuthoring` and gets **0 results**. What repairs the link is a single line in the root charter spelling out that RAM means Requirements Authoring and Management. That is a charter doing search-enablement, and it is the same reason this course tells you to spell abbreviations out.
 
-(All four counts were searched against Project Pulse `main` on 2026-09-20 and are worth re-running rather than trusting, which takes about a minute.)
+(These counts are files that contain the exact word, searched with `git grep -l` on Project Pulse `main` at `957df1c`, 2027-01-01. They grow with the code, so re-run them rather than trusting them; it takes about a minute.)
 
 This is the mechanism behind everything in 4.1, and it has a practical consequence you can act on today.
 

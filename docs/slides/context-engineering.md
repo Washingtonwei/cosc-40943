@@ -274,13 +274,13 @@ Four turns. Walk them slowly. The reason it took four and not fifteen is the nex
 
 Turn 1 greps `PeerEvaluation`.
 
-**83 hits.** Four turns to the method.
+**89 files.** Four turns to the method.
 |||
 **"peer review score"**
 
 Turn 1 greps `peerReview`.
 
-**0 hits.** The codebase says `PeerEvaluation`.
+**0 files.** The codebase says `PeerEvaluation`.
 :::
 
 ::: warn
@@ -288,7 +288,7 @@ A miss does not stop it. It widens, reads five wrong files, and gets there with 
 :::
 
 ::: note
-Both numbers are real, searched against Project Pulse `main` on 20 September 2026. Run the search live if the projector allows; zero results landing in front of them beats a slide claiming zero results.
+Both numbers are real, searched with `git grep -l` on Project Pulse `main` at `957df1c`, 1 January 2027. Run the search live if the projector allows; zero results landing in front of them beats a slide claiming zero results.
 :::
 
 ## Your glossary is your search index {.center}
